@@ -8,7 +8,7 @@
 <h3>Welcome to the Compass GitHub Wiki!</h3>
 
   <p align="center">
-    Project Compass is a civic app we are building for the San Francisco Unified School District. The app seeks to assist Teachers with setting and tracking goals for students with disabilities. <br />
+    Compass is a civic app we are building for the San Francisco Unified School District. The app seeks to assist Teachers with setting and tracking goals for students with disabilities. <br />
     <br />
     <a href="https://github.com/sfbrigade/compass/issues">Report Bug</a>
     ·
