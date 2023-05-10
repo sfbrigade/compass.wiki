@@ -141,7 +141,7 @@ You must contact a team member on Slack on our proj-compass-tech channel to get 
 
 ### Submitting Pull Requests
 
-* Push to your branch in GitHub (git push origin mybranchname)
+* Push to your branch in GitHub (`git push origin mybranchname`)
 * Open a pull request and use the balloon-with-upward-arrow icon to link to the issue 
 * Submit the Pull Request
 * Assign 1-2 team members to review the PR
