@@ -125,6 +125,12 @@ Currently, we are writing up new issues in the GitHub Projects board for Compass
 <a href="https://github.com/sfbrigade/compass/blob/main/README.md">Please use the Repo's README</a> to handle installation. 
 You must contact a team member on Slack on our proj-compass-tech channel to get Auth working, but can do work without that step if you change your url after running "npm run dev" to localhost:3000/cmDashboard, but without logging in you will get Auth errors and will not be able to use the user flows like adding students or staff without hardcoding a CM user_id in your frontend component.
 
+**Special Note Regarding Auth**
+
+If your Auth worked and then suddenly it does not, it may be that the cookies in your browser are not reflecting the current Auth correctly. This will especially be the case if you migrated the database since the last time you signed in! You can enter the following command into your browser, which will direct you to the cookies for localhost so you can clear just them.
+
+```chrome://settings/content/all?searchSubpage=localhost```
+
 ### Using GitHub Issues
 
 Our Projects board is here: <a href="https://github.com/orgs/sfbrigade/projects/6/views/1">Compass Project Board</a>
