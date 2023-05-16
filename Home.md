@@ -214,7 +214,7 @@ export default ThisSpecificForm;
 
 * After NO MORE THAN 250 lines of code + editing (hopefully much less) do a Pull Request (see below)
 
-* BEFORE your PR, you are going to want to run the (<a href="#linters">linters</a>) to pass the checks we have set up on GitHub. This doesn't affect your code's functionality, but it makes it consistent with the code base and thus easier to read.
+* BEFORE your PR, you are going to want to run the <a href="#linters">linters</a> to pass the checks we have set up on GitHub. This doesn't affect your code's functionality, but it makes it consistent with the code base and thus easier to read.
 
 ### Submitting Pull Requests
 
@@ -222,7 +222,7 @@ export default ThisSpecificForm;
 * Open a pull request and use the balloon-with-upward-arrow icon to link to the issue 
 * Submit the Pull Request
 * Assign 1-2 team members to review the PR
-* Follow up on comments, run any (<a href="#linters">linters</a>), and push committed edited code to your branch on GitHub
+* Follow up on comments, run any <a href="#linters">linters</a>, and push committed edited code to your branch on GitHub
 * After approval, squash and merge your PR
 * Delete branch
 
