@@ -112,7 +112,7 @@ Currently, we are writing up new issues in the GitHub Projects board for Compass
 * Node
 * PostgreSQL
 * Zapatos
-* Docker (optional)
+* Docker (optional for installation but required to have on your desktop for testing to work)
 * Ava (for back-end testing)
 
 
@@ -183,7 +183,7 @@ export default ThisSpecificForm;
             The tables we will be using in our database can be added to and altered via the schema in this file. If you are changing the tables in the database, edit these files, and then remember to migrate your local database(`npm run db:reset`).
         * Routers
             * The asynchronous database queries are written here in <a href="https://kysely-org.github.io/kysely/">Kysely</a>. These files will be where you write your back-end functions.
-            * Please write a test or two in another file in "routers", named "myfilename.test.ts" (changeout "myfilename" with your back-end filename). See <a href="https://github.com/avajs/ava">the ava docs</a> for reference or review the other already-built tests in the "routers" folder to see how we are doing them. Run your tests using the `npm run test` command
+            * Please write a test or two in another file in "routers", named "myfilename.test.ts" (changeout "myfilename" with your back-end filename). See <a href="https://github.com/avajs/ava">the ava docs</a> for reference or review the other already-built tests in the "routers" folder to see how we are doing them. **IMPORTANT** In order for any tests to pass, you must have Docker Desktop downloaded and open. It doesn't have to be doing anything, just as long as it is open. Run your tests using the `npm run test` command. 
     * tRPC queries
         Client-side queries are created <a href="https://trpc.io/">with tRPC</a> in the front-end components and then implemented in <a href="https://kysely-org.github.io/kysely/">Kysely</a> in the "backend/routers" folder files, which turns them into PostgreSQL SQL queries for us.
     * Styles
