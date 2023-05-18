@@ -270,6 +270,7 @@ Try to name your functions and components well. It's better to have a long, spec
 ### Testing
 
 When you are building components that interact with the back-end, please write a test or two in another file in "routers", named "myfilename.test.ts" (changeout "myfilename" with your back-end filename). See <a href="https://github.com/avajs/ava">the ava docs</a> for reference or review the other already-built tests in the "routers" folder to see how we are doing them.
+**IMPORTANT**: In order for any tests to pass, you must have Docker Desktop downloaded and open. It doesn't have to be doing anything, just as long as it is open. Run your tests using the `npm run test` command.
 
 <a name="linters"></a>
 
