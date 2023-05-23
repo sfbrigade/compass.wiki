@@ -1,5 +1,5 @@
 <a name="wiki-top"></a>
-<p align="right">Last edit May 15th, 2023</p>
+<p align="right">Last edit May 22nd, 2023</p>
 
 <div align="center">
   <a href="https://github.com/sfbrigade/compass.git">
@@ -223,6 +223,7 @@ export default ThisSpecificForm;
 * Submit the Pull Request
 * Assign 1-2 team members to review the PR
 * Follow up on comments, run any <a href="#linters">linters</a>, and push committed edited code to your branch on GitHub
+* On your pull request, on the Reviewers in the upper right-hand corner, push the refresh symbol next to your reviewers to alert them that a change has been made and that the PR is ready for review again.
 * After approval, squash and merge your PR
 * Delete branch
 
