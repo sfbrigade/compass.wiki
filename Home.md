@@ -1,5 +1,5 @@
 <a name="wiki-top"></a>
-<p align="right">Last edit May 22nd, 2023</p>
+<p align="right">Last edit June 14th, 2023</p>
 
 <div align="center">
   <a href="https://github.com/sfbrigade/compass.git">
@@ -61,9 +61,12 @@
 
 ## About The Project
 
-Hello, Engineers seeking to contribute to the Compass app!
+Hello, Engineers and Designers seeking to contribute to the Compass app!
 This Wiki is set up to guide you on how to contribute to the repo, and will hopefully answer a few of your questions as to what phase the project is in and how to adopt issues and build out components.
 This wiki will be updated when possible, revision date noted at the top of the Wiki.
+
+<h2>Note: Designers</h2>
+Most of the information on this home page is directed towards how to contribute as a Software Developer, though it may have some choice information for you. For Design-Team-Specific Documentation, head to the <a href="https://github.com/sfbrigade/compass/wiki/Design-Team">Design Team's Page in the wiki</a>
 
 ### Project Overview
 
