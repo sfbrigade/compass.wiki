@@ -144,24 +144,23 @@ Since this is an open-source project, we are all here voluntarily in our spare t
 
 If you have self-assigned an issue, please be sure to:
 * Have 2-4 assignees working on each issue
-* Be aware of your commitments, don’t commit to too many things at once, and let the tech team know via the Slack Channel if you have to step back for a few days and allow others to step forward and get coding experience
+* Be aware of your commitments, don’t commit to too many things at once, and let the tech team know via the Slack Channel if you have to step back for a few days and allow others to step forward and get coding experience. This should be fun, or at least pleasantly challenging, and if it starts to get stressful, please reach out on the Slack Channels!
 * When you meet up to pair-program, agree on how you will handle Code Reviews: E.g.: If the person submitting the PR will be responsible for addressing comments or if the other contributors can address comments.
 * Even if the issue is not resolved, so long as your code is a good start and passes the checks locally, push any Liveshared code to your issue branch in GitHub after a group session, even if you are not ready for a PR, so your teammates can access it. Do this even if you plan on working on it solo later. (You can simply communicate what your future plans are)
-* Feel free to create new issues for fixes if your group PR has already been submitted, or push those fixes up to the same branch if the PR is still open/not reviewed.
-* Have teammates communicate what everyone plans on doing before the next meetup, especially before any meetings
-To prevent a bottleneck or duplicating efforts, Let your teammates know as soon as you know if you cannot work on your part. Maybe they have more time than you, but even if not, at least you’ll all know what’s up.
+* Feel free to create new issues for fixes if your group PR has already been submitted, or push those fixes up to the same branch if the PR is still open/ and is not reviewed.
+* Have teammates communicate what everyone plans on doing before the next meetup, ESPECIALLY before any meetings
+* Have something come up in your life? To prevent a bottleneck or duplicating our efforts, Let your teammates know AS SOON as you know if you cannot work on your part. Maybe they have more time than you, but even if not, at least you’ll all know what’s up.
 * Communicate with your colleagues about any complex Code Review comments and agree on who will address them - You CAN include the reviewer in these discussions if you need clarity! ;)
-* If none of you have the time or energy to address comments, open it up to the tech group on the Tech channel. We’re all here to contribute and this may give someone the chance to help that they were hoping for.
-* You don’t HAVE to let other engineers fix your code or implement your ideas, but be realistic about your energy and time - your contributions are valuable and you will have more chances to do cool things later if you can’t fix something at this time.
-* You may find your solution creates non-breaking bugs while still solving the issue. So long as your PR passes the tests, PLEASE submit the PR, with a comment about the bug. Then you can create a bug issue, linking/noting the branch of your PR, and you’ll be giving another engineer a chance to work! If they can’t, you can always fix the bug after your PR has been merged.
+* If none of you have the time or energy to address comments, open it up to the tech group on the Slack Tech channel. We’re all here to contribute and this may give someone the chance to help that they were hoping for.
+* You don’t HAVE to let other engineers fix your code or implement your ideas, but be realistic about your energy and time - your contributions are valuable and you WILL have more chances to do cool things later if you can’t fix something at this time.
+* You may find your solution creates non-breaking bugs while still solving the issue. So long as your PR passes the tests, PLEASE submit the PR, with a comment about the bug. Then you can create a bug issue afterward, linking/noting the branch of your PR, and you’ll be giving another engineer a chance to work! If they can’t, you can always fix the bug after your PR has been merged.
 * If your team has a PR that seems stuck in Code Review, reach out to your teammates to check on them
 * If you see a PR or issue that seems stuck in Code Review, the code and comments look fixable, and no new commits have been pushed up for a week or so after comments have been created, reach out to the assignees via Slack or during a meeting and let them know you’d love a chance to help
 * If the above team cannot get back to you in 2-3 days, address the tech group on Slack or at one of the many meetings to check to see if those folks are ok - it’s possible the teammates DM’d someone else about a change of plans due to unforeseen circumstances, and the person they messaged hasn’t had a chance to tell the group.
-* Once you have the go-ahead from the assignees or the tech team to tackle the bottleneck, follow the steps in Code Review to get the branch, and then you can
-`git push origin branchname`
-with your fixes and they should be added to the PR.
+* Once you have the go-ahead from the assignees or the tech team to tackle the bottleneck, <a href="#co-authoring">follow the steps in Co-authoring</a> 
 * Feel free to update the tech channel with your intentions.
 
+TL/DR: Be real and fast about acknowledging your available energy and time, to yourself and to your teammates. Everyone is looking for more ways to help and if you have to step away, they would be as relieved to have the opportunity to contribute as you would be to be able to not stress about it.
 
 ### Using GitHub Issues
 
@@ -246,9 +245,11 @@ export default ThisSpecificForm;
 
 * After NO MORE THAN 250 lines of code + editing (hopefully much less) do a Pull Request (see below)
 
-* BEFORE your PR, you are going to want to run the <a href="#linters">linters</a> to pass the checks we have set up on GitHub. This doesn't affect your code's functionality, but it makes it consistent with the code base and thus easier to read.
+* BEFORE your PR, if you do not have auto-linters set up in your VS Code settings, you are going to want to run the <a href="#linters">linters</a> to pass the checks we have set up on GitHub. This doesn't affect your code's functionality, but it makes it consistent with the code base and thus easier to read.
+
 
 ### Co-authoring
+
 NOTE on Co-Authoring! If you are working on an issue with other engineers, PLEASE remember to commit with the co-author's information in mind. Get your colleagues' git-commit-specific email(s). That way they will get credit on their GitHub account when the PR merges.
 
 This is the command-line co-authoring format: note the beginning and end " quotes and the space after :
@@ -261,10 +262,18 @@ git commit -m "commit message goes here
 Co-authored-by: NAME <NAME@EXAMPLE.COM>
 Co-authored-by: ANOTHER-NAME <ANOTHER-NAME@EXAMPLE.COM>"
 ```
+#### If your colleague pushed your LiveShare code up to Github and you agreed to work on it, use terminal commands:
 
+    `git fetch --all` and
 
+    `git checkout branchname` (where branchname is the PR or remote branch branchname)
 
-[You can find out more about it here: ](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors)
+This puts a local version of that branch onto your computer.
+Then push your completed code up with co-authoring credits (see above) when possible:
+
+     `git push origin branchname`
+
+[You can find out more about co-authoring here: ](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors)
 
 
 ### Submitting Pull Requests
@@ -286,6 +295,8 @@ Co-authored-by: ANOTHER-NAME <ANOTHER-NAME@EXAMPLE.COM>"
     `git fetch --all`
 
     `git checkout branchname` (where branchname is the PR branchname)
+
+If it doesn't load, it could be that you have to `npm install`, or possibly there are new permissions for your env.local that you need to get from a teammate. You can check with the engineer who submitted the PR or their teammates if it will not work.
 
 * Review the code for its clarity, any redundancy, good, understandable names for functions and components, and naming conventions.
 * In order to put your comments in GitHub for the PR owner to review, go to the PR in GitHub and click "Add your review". Hover over the code in question until the blue "+" sign appears, and add your comments. Feel free to distinguish between must-have and would-be-nice changes.
