@@ -1,5 +1,5 @@
 <a name="wiki-top"></a>
-<p align="right">Last edit June 14th, 2023</p>
+<p align="right">Last edit August 14th, 2023</p>
 
 <div align="center">
   <a href="https://github.com/sfbrigade/compass.git">
@@ -33,9 +33,11 @@
     <li>
       <a href="#getting-started">Getting Started</a>
       <ul>
+        <li><a href="#tech-team-agreement">Tech Team Agreement</a></li>
         <li><a href="#using-github-issues">Using GitHub Issues</a></li>
         <li><a href="#adding-components">Adding Components</a></li>
         <li><a href="#git-workflow">Git Workflow</a></li>
+        <li><a href="#co-authoring">Co-authoring</a></li>
         <li><a href="#submitting-pull-requests">Submitting Pull Requests</a></li>
         <li><a href="#code-review-process">Code Review Process</a></li>
       </ul>
@@ -103,8 +105,8 @@ We are currently on the tail end of the design phase, and the Design Team and Pr
 
 ### Current Development Phase
 
-The MVP (Minimum Viable Product) for the app is Group 1's work: the Case Manager Initial View. The Para view and Data Visualization view will inform how we set that up, but they are not a necessary part of coding the MVP.
-Currently, we are writing up new issues in the GitHub Projects board for Compass, and self-assigning them. We are currently working on any components we are sure will be needed, and displaying them in the Case Manager Dashboard file as React Components. 
+The MVP (Minimum Viable Product) for the app is Group 1's work: the Case Manager Initial View and Group 2's work: The Para View for Data Collection. The Data Visualization view will inform how we set that up, but is not a necessary part of coding the MVP.
+Currently, we are writing up new issues in the GitHub Projects board for Compass, and self-assigning them. We are currently working on any components we are sure will be needed, and displaying them in the Case Manager Dashboard file as React Components. Though we are working on some Para View components, we have not yet integrated toggling to them from the Case Manager View.
 
 ### Tech Stack
 
@@ -126,13 +128,40 @@ Currently, we are writing up new issues in the GitHub Projects board for Compass
 ## Getting Started
 
 <a href="https://github.com/sfbrigade/compass/blob/main/README.md">Please use the Repo's README</a> to handle installation. 
-You must contact a team member on Slack on our proj-compass-tech channel to get Auth working, but can do work without that step if you change your url after running "npm run dev" to localhost:3000/cmDashboard, but without logging in you will get Auth errors and will not be able to use the user flows like adding students or staff without hardcoding a CM user_id in your frontend component.
+You must contact a team member on Slack on our proj-compass-tech channel to get Auth working; without logging in with the right credentials, you will get Auth errors and may be redirected to the Sign-In Page.
 
 **Special Note Regarding Auth**
 
 If your Auth worked and then suddenly it does not, it may be that the cookies in your browser are not reflecting the current Auth correctly. This will especially be the case if you migrated the database since the last time you signed in! You can enter the following command into your browser, which will direct you to the cookies for localhost so you can clear just them.
 
 ```chrome://settings/content/all?searchSubpage=localhost```
+
+
+### Tech Team Agreement
+## AKA How to Manage Your Time and Energy as a Contributor, Via Great Communication
+
+Since this is an open-source project, we are all here voluntarily in our spare time, which can lead to a loss of communication between team members and persistence on tasks, both of which make things Less Fun. In order to alleviate pressure and still keep the work flowing, this addresses your responsibilities as a team member, so you can rest easy knowing you are doing the right thing if you want to step in or need to step away. <a href="#using-github-issues">Click here to move on to Using GitHub Issues</a>
+
+If you have self-assigned an issue, please be sure to:
+* Have 2-4 assignees working on each issue
+* Be aware of your commitments, don’t commit to too many things at once, and let the tech team know via the Slack Channel if you have to step back for a few days and allow others to step forward and get coding experience
+* When you meet up to pair-program, agree on how you will handle Code Reviews: E.g.: If the person submitting the PR will be responsible for addressing comments or if the other contributors can address comments.
+* Even if the issue is not resolved, so long as your code is a good start and passes the checks locally, push any Liveshared code to your issue branch in GitHub after a group session, even if you are not ready for a PR, so your teammates can access it. Do this even if you plan on working on it solo later. (You can simply communicate what your future plans are)
+* Feel free to create new issues for fixes if your group PR has already been submitted, or push those fixes up to the same branch if the PR is still open/not reviewed.
+* Have teammates communicate what everyone plans on doing before the next meetup, especially before any meetings
+To prevent a bottleneck or duplicating efforts, Let your teammates know as soon as you know if you cannot work on your part. Maybe they have more time than you, but even if not, at least you’ll all know what’s up.
+* Communicate with your colleagues about any complex Code Review comments and agree on who will address them - You CAN include the reviewer in these discussions if you need clarity! ;)
+* If none of you have the time or energy to address comments, open it up to the tech group on the Tech channel. We’re all here to contribute and this may give someone the chance to help that they were hoping for.
+* You don’t HAVE to let other engineers fix your code or implement your ideas, but be realistic about your energy and time - your contributions are valuable and you will have more chances to do cool things later if you can’t fix something at this time.
+* You may find your solution creates non-breaking bugs while still solving the issue. So long as your PR passes the tests, PLEASE submit the PR, with a comment about the bug. Then you can create a bug issue, linking/noting the branch of your PR, and you’ll be giving another engineer a chance to work! If they can’t, you can always fix the bug after your PR has been merged.
+* If your team has a PR that seems stuck in Code Review, reach out to your teammates to check on them
+* If you see a PR or issue that seems stuck in Code Review, the code and comments look fixable, and no new commits have been pushed up for a week or so after comments have been created, reach out to the assignees via Slack or during a meeting and let them know you’d love a chance to help
+* If the above team cannot get back to you in 2-3 days, address the tech group on Slack or at one of the many meetings to check to see if those folks are ok - it’s possible the teammates DM’d someone else about a change of plans due to unforeseen circumstances, and the person they messaged hasn’t had a chance to tell the group.
+* Once you have the go-ahead from the assignees or the tech team to tackle the bottleneck, follow the steps in Code Review to get the branch, and then you can
+`git push origin branchname`
+with your fixes and they should be added to the PR.
+* Feel free to update the tech channel with your intentions.
+
 
 ### Using GitHub Issues
 
@@ -154,7 +183,7 @@ Most files we will be using are in the src folder:
         The components we will be building are going to display in the components in the "pages" folder. In Next.js, the pages folder creates the URLs to which users navigate. Most of the Case Manager View components or navigation to them will render via the "pages/cmDashboard.tsx" file
     * Components (frontend component builds)
         Most of the components that render into the different views and the user-action handler functions will "live" in the "components" folder. For the MVP (CM View), these will be in the "components/case_manager" folder.
-        * As with React, you can pass props, including functions, but passing props in TypeScript and with Next.js has to be done with interfaces and deconstructed, like:
+        * As with React, you can pass props, including functions, but passing props in TypeScript and with Next.js has to be done with interfaces or types and deconstructed, like:
 
 ** Parent Component **
 
@@ -193,7 +222,7 @@ export default ThisSpecificForm;
         The CSS for this app is still under development, but whatever you'd like to work with, be it a global CSS stylesheet, inline CSS, or tailwindCSS, go for it! Simply understand that *less is better* right now, since the UX/UI Team is coming up with their solutions and things are in flux, so we are concentrating on the build rather than the styling at this time.
 * Comments: Please use comments to clarify EITHER: what your code is intended to do (though this can be solved with good, clear naming choices), or if there is future work planned and it's not obvious that's the case.
 
-### Git Workflow
+### Git Workflow 
 
 * When you open up your app and get it running and have saved any changes on your local branch, be sure to switch to main and pull any recently merge PR's:
 
@@ -209,7 +238,7 @@ export default ThisSpecificForm;
 
 `git add .` (or specify the additions you want by entering `git status` and then only `git add changedfile` where "changedfile" is the specific file you want to commit) 
 
-`git commit` (You can use the -m shortcut if you already do, but it apparently removes some of the metadata from your commit, so I am describing the "long form" commit flow)
+`git commit` (You can use the -m shortcut if you already do or you wish to include co-author credits, but it apparently removes some of the metadata from your commit, so I am describing the "long form" commit flow) <a href="#co-authoring">Please click here for notes on co-authoring</a>
 
 * You have to hit 'i' to be able to insert your commit message. Please try to make your commit messages *meaningful* and generally start with a verb, like "added button to add student form" or "successfully rendered para data from specific cm's staff list".
 
@@ -218,6 +247,25 @@ export default ThisSpecificForm;
 * After NO MORE THAN 250 lines of code + editing (hopefully much less) do a Pull Request (see below)
 
 * BEFORE your PR, you are going to want to run the <a href="#linters">linters</a> to pass the checks we have set up on GitHub. This doesn't affect your code's functionality, but it makes it consistent with the code base and thus easier to read.
+
+### Co-authoring
+NOTE on Co-Authoring! If you are working on an issue with other engineers, PLEASE remember to commit with the co-author's information in mind. Get your colleagues' git-commit-specific email(s). That way they will get credit on their GitHub account when the PR merges.
+
+This is the command-line co-authoring format: note the beginning and end " quotes and the space after :
+In the terminal after adding your changes with `git add .`, write:
+
+```
+git commit -m "commit message goes here
+>
+>
+Co-authored-by: NAME <NAME@EXAMPLE.COM>
+Co-authored-by: ANOTHER-NAME <ANOTHER-NAME@EXAMPLE.COM>"
+```
+
+
+
+[You can find out more about it here: ](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors)
+
 
 ### Submitting Pull Requests
 
