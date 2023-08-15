@@ -140,27 +140,32 @@ If your Auth worked and then suddenly it does not, it may be that the cookies in
 ### Tech Team Agreement
 ## AKA How to Manage Your Time and Energy as a Contributor, Via Great Communication
 
-Since this is an open-source project, we are all here voluntarily in our spare time, which can lead to a loss of communication between team members and persistence on tasks, both of which make things Less Fun. In order to alleviate pressure and still keep the work flowing, this addresses your responsibilities as a team member, so you can rest easy knowing you are doing the right thing if you want to step in or need to step away. <a href="#using-github-issues">Click here to move on to Using GitHub Issues</a>
+Since this is an open-source project, we are all here voluntarily in our spare time, which can contribute to a loss of communication between team members and persistence on tasks, both of which make things Less Fun For Everyone. In order to alleviate pressure and still keep the work flowing and interesting, this addresses your responsibilities as a team member, so you can rest easy knowing you are doing the right thing if you want to step in or need to step away. <a href="#using-github-issues">Click here to move on to Using GitHub Issues</a>
 
-If you have self-assigned an issue, please be sure to:
-* Have 2-4 assignees working on each issue
-* Be aware of your commitments, don’t commit to too many things at once, and let the tech team know via the Slack Channel if you have to step back for a few days and allow others to step forward and get coding experience. This should be fun, or at least pleasantly challenging, and if it starts to get stressful, please reach out on the Slack Channels!
+#### If You Have Self-assigned An Issue:
+Please:
+* Communicate Progress or blockers EARLY AND OFTEN with your teammates, on the slack channels, and in meetings! :)
+* We encourage making TODOs rather than trying to make a PR perfect - if your PR passes the checks and solves the big issue, submit the PR and make small TODO issues for more work, giving another engineer (or you!) another opportunity to contribute.
+* Have 2-4 assignees working on each issue.
+* Be aware of your commitments, don’t commit to too many things at once, and also let the tech team know via the Slack Channel if you have to step back, even for a few days. This allows others to step forward and get coding experience.
 * When you meet up to pair-program, agree on how you will handle Code Reviews: E.g.: If the person submitting the PR will be responsible for addressing comments or if the other contributors can address comments.
-* Even if the issue is not resolved, so long as your code is a good start and passes the checks locally, push any Liveshared code to your issue branch in GitHub after a group session, even if you are not ready for a PR, so your teammates can access it. Do this even if you plan on working on it solo later. (You can simply communicate what your future plans are)
-* Feel free to create new issues for fixes if your group PR has already been submitted, or push those fixes up to the same branch if the PR is still open/ and is not reviewed.
-* Have teammates communicate what everyone plans on doing before the next meetup, ESPECIALLY before any meetings
+* Even if the issue is not resolved, if your code is a good start and passes the checks locally, push any Liveshared code to your issue branch in GitHub after a group session, even if you are not ready for a PR, so your teammates can access it. Do this even if you plan on working on it solo later. (Simply communicate what your future plans are)
+* Feel free to create new issues for TODOs or Bugs if your group PR has already been submitted, or push those fixes up to the same branch if the PR is still open and is not reviewed.
+* Have teammates communicate what everyone plans on doing before the next meetup, ESPECIALLY before any meetings.
 * Have something come up in your life? To prevent a bottleneck or duplicating our efforts, Let your teammates know AS SOON as you know if you cannot work on your part. Maybe they have more time than you, but even if not, at least you’ll all know what’s up.
 * Communicate with your colleagues about any complex Code Review comments and agree on who will address them - You CAN include the reviewer in these discussions if you need clarity! ;)
 * If none of you have the time or energy to address comments, open it up to the tech group on the Slack Tech channel. We’re all here to contribute and this may give someone the chance to help that they were hoping for.
-* You don’t HAVE to let other engineers fix your code or implement your ideas, but be realistic about your energy and time - your contributions are valuable and you WILL have more chances to do cool things later if you can’t fix something at this time.
+* Be realistic about your energy and time - You don’t HAVE to let other engineers fix your code or implement your ideas, but you WILL have more chances to do cool things later if you can’t implement something at this time.
 * You may find your solution creates non-breaking bugs while still solving the issue. So long as your PR passes the tests, PLEASE submit the PR, with a comment about the bug. Then you can create a bug issue afterward, linking/noting the branch of your PR, and you’ll be giving another engineer a chance to work! If they can’t, you can always fix the bug after your PR has been merged.
 * If your team has a PR that seems stuck in Code Review, reach out to your teammates to check on them
+
+**TL/DR:** Communicate fast and early and have fun with this project. Be real and quick about acknowledging your available energy and time, to yourself and to your teammates. Everyone is looking for more ways to help and if you have to step away, they would be as relieved to have the opportunity to contribute as you would be to be able to not stress about it.
+
+#### If You Want To Contribute?
 * If you see a PR or issue that seems stuck in Code Review, the code and comments look fixable, and no new commits have been pushed up for a week or so after comments have been created, reach out to the assignees via Slack or during a meeting and let them know you’d love a chance to help
 * If the above team cannot get back to you in 2-3 days, address the tech group on Slack or at one of the many meetings to check to see if those folks are ok - it’s possible the teammates DM’d someone else about a change of plans due to unforeseen circumstances, and the person they messaged hasn’t had a chance to tell the group.
 * Once you have the go-ahead from the assignees or the tech team to tackle the bottleneck, <a href="#co-authoring">follow the steps in Co-authoring</a> 
 * Feel free to update the tech channel with your intentions.
-
-TL/DR: Be real and fast about acknowledging your available energy and time, to yourself and to your teammates. Everyone is looking for more ways to help and if you have to step away, they would be as relieved to have the opportunity to contribute as you would be to be able to not stress about it.
 
 ### Using GitHub Issues
 
