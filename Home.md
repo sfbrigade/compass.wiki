@@ -268,15 +268,14 @@ Co-authored-by: NAME <NAME@EXAMPLE.COM>
 Co-authored-by: ANOTHER-NAME <ANOTHER-NAME@EXAMPLE.COM>"
 ```
 #### If your colleague pushed your LiveShare code up to Github and you agreed to work on it, use terminal commands:
+`git fetch --all` and
 
-    `git fetch --all` and
-
-    `git checkout branchname` (where branchname is the PR or remote branch branchname)
+`git checkout branchname` (where branchname is the PR or remote branch branchname)
 
 This puts a local version of that branch onto your computer.
 Then push your completed code up with co-authoring credits (see above) when possible:
 
-     `git push origin branchname`
+`git push origin branchname`
 
 [You can find out more about co-authoring here: ](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/creating-a-commit-with-multiple-authors)
 
