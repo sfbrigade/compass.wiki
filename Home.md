@@ -123,7 +123,7 @@ We are currently in the middle of the build and could use the help! Much of the 
 ## Getting Started
 
 <a href="https://github.com/sfbrigade/compass/blob/main/README.md">Please use the Repo's README</a> to handle installation. 
-You must contact a team member on Slack on our proj-compass-tech channel to get Auth working; without logging in with the right credentials, you will get Auth errors and may be redirected to the Sign-In Page.
+You must contact a team member on Slack on our proj-compass-tech channel to get Auth working (the team member will need to add you to the repo/Compass Engineering team); without logging in with the right credentials, you will get Auth errors and may be redirected to the Sign-In Page.
 You will also need to create your own <a href="https://support.google.com/cloud/answer/6158849?hl=en">Google Client ID</a> and Secret for the project, set up for a web applicaton.
 
 **Special Note Regarding Auth**
