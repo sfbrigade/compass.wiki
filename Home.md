@@ -254,6 +254,8 @@ export default ThisSpecificForm;
 
 NOTE on Co-Authoring! If you are working on an issue with other engineers, PLEASE remember to commit with the co-author's information in mind. Get your colleagues' git-commit-specific email(s). That way they will get credit on their GitHub account when the PR merges.
 
+Make sure to use either 1) the email they signed up with for GitHub or 2) the GitHub commit email
+
 This is the command-line co-authoring format: note the beginning and end " quotes and the space after :
 In the terminal after adding your changes with `git add .`, write:
 
