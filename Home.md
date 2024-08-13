@@ -168,7 +168,8 @@ Please:
 
 Our Projects board is here: <a href="https://github.com/orgs/sfbrigade/projects/6/views/1">Compass Project Board</a>
 
-The Projects board contains issues for the Eng Team as well as other Compass teams, like the Design Team. Eng team issues are discerned by the ending "[ENG]" in their names, and/or the green "engineering" label.
+The Projects board contains issues for the Eng Team as well as other Compass teams, like the Design Team. Eng team issues are discerned by the ending the green "engineering" label. The Project Board has two tabs to see the issues in different formatting: [Eng open issues ](https://github.com/orgs/sfbrigade/projects/6/views/6) is a list of the issues and [Eng Open Board](https://github.com/orgs/sfbrigade/projects/6/views/9) is a Kanban board version. 
+
 You can add issues to the "Todo" list as they become obvious from meetings and discussions of the app. More will be added now that the 3 View groups are together.
 * Try to be clear in describing the issue you are creating, and include any steps you think need to be taken into consideration. (Feel free to use <a href="https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet">markdown language</a> to create bullet points and checkboxes. Include diagrams where possible - you can copy/paste an image into a comment and GitHub will create a link for it.
 * Try to break down issues into components that can be built within 1-2 week sprints, and make extra Task issues to handle the different parts of the implementation, like the component, the CSS styling, and the testing.
