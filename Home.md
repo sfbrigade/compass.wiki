@@ -1,5 +1,5 @@
 <a name="wiki-top"></a>
-<p align="right">Last edit January 25th, 2024</p>
+<p align="right">Last edit August 2024</p>
 
 <div align="center">
   <a href="https://github.com/sfbrigade/compass.git">
