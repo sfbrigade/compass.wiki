@@ -1,5 +1,5 @@
 <a name="wiki-top"></a>
-<p align="right">Last edit August 2024</p>
+<p align="right">Last edit August 20th, 2024</p>
 
 <div align="center">
   <a href="https://github.com/sfbrigade/compass.git">
@@ -215,6 +215,7 @@ export default ThisSpecificForm;
     * Backend
         * db/migrations/1_initial-migrations.sql
             The tables we will be using in our database can be added to and altered via the schema in this file. If you are changing the tables in the database, edit these files, and then remember to migrate your local database(`npm run db:reset`) and then bring up the change in Slack. For right now, data consistency is not important, but once we go to Production, we will have to retain the user data.
+If you'd like to seed your database with test data, you can use the seed script to do so(`npm run db:seed`). This should be done after logging into the app, so that a user exists in the user table.
         * Routers
             * The asynchronous database queries are written here in <a href="https://kysely-org.github.io/kysely/">Kysely</a>. These files will be where you write your back-end functions.
             * When making a new API, please write an API test or two in another file in "routers", named "myfilename.test.ts" (changeout "myfilename" with your back-end filename). See <a href="https://github.com/avajs/ava">the ava docs</a> for reference or review the other already-built tests in the "routers" folder to see how we are doing them. **IMPORTANT** In order for any tests to pass, you must have Docker Desktop downloaded and open. It doesn't have to be doing anything, just as long as it is open. Run your tests using the `npm run test` command. 
