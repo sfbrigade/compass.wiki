@@ -1,5 +1,5 @@
 <a name="wiki-top"></a>
-<p align="right">Last edit August 20th, 2024</p>
+<p align="right">Last edit September 17th, 2024</p>
 
 <div align="center">
   <a href="https://github.com/sfbrigade/compass.git">
@@ -302,7 +302,9 @@ Then push your completed code up with co-authoring credits (see above) when poss
 
     `git checkout branchname` (where branchname is the PR branchname)
 
-If it doesn't load, it could be that you have to `npm install`, or possibly there are new permissions for your env.local that you need to get from a teammate. You can check with the engineer who submitted the PR or their teammates if it will not work.
+*If dependencies were updated in the PR, be sure to run `npm install`
+
+If it doesn't load, it could be that there are new permissions for your env.local that you need to get from a teammate. You can check with the engineer who submitted the PR or their teammates if it will not work.
 
 * Review the code for its clarity, any redundancy, good, understandable names for functions and components, and naming conventions.
 * In order to put your comments in GitHub for the PR owner to review, go to the PR in GitHub and click "Add your review". Hover over the code in question until the blue "+" sign appears, and add your comments. Feel free to distinguish between must-have and would-be-nice changes.
