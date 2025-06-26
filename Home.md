@@ -77,7 +77,6 @@ Historically, Case Managers (CM's) would use spreadsheets to store students' pro
 
 The Compass app seeks to make CM's setup of the data collection activities straightforward, but most importantly seeks to make the activity data collection for the Paras fast and simple.
 After allowing for easy data collection, the Compass app will graph that data for the CM to have an easy visualization of the students' progress on each Benchmark (the activities that lead toward a student reaching an IEP goal). This way, the CM can be quicker to adapt and adjust the activities for the student, and can compose Progress reports for the stakeholders.
-You can learn more about it at the project’s [original Notion](https://sfbrigade.notion.site/Compass-source-of-truth-db118a6d51344dccadc49d1988662d66)
 
 
 ---
@@ -372,7 +371,6 @@ Try to stick with the UX/UI team's styles per the Figma as much as possible. The
 
 * <a href="https://github.com/orgs/sfbrigade/projects/6/views/1">Compass's Projects (kanban) board</a>
 * <a href="https://docs.google.com/spreadsheets/d/1dw0Xo_0jERjTTwksfvzzQ8kPh6BCIgzgeYeNsZ_7mU0/edit?usp=sharing">Tessa's Compass Cheatsheet</a>
-* <a href="https://sfbrigade.notion.site/Compass-source-of-truth-db118a6d51344dccadc49d1988662d66">Project Compass Notion (not currently being updated)</a>
 * <a href="https://nextjs.org/">Next.js</a>
 * <a href="https://trpc.io/">tRPC</a>
 * <a href="https://kysely-org.github.io/kysely/">Kysely</a>
