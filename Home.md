@@ -1,5 +1,5 @@
 <a name="wiki-top"></a>
-<p align="right">Last edit September 17th, 2024</p>
+<p align="right">Last edit June 25th, 2025</p>
 
 <div align="center">
   <a href="https://github.com/sfbrigade/compass.git">
@@ -86,7 +86,7 @@ You can learn more about it at the project’s [original Notion](https://sfbriga
 
 ### Current Teams
 
-Compass is split up into five teams, though we currently all meet together weekly to update all teams on progress. Most teams also have a separate meeting during the week. You can find out more on our Slack, which you can join on <a href="https://www.sfcivictech.org/">our site here</a>
+Compass is split up into five teams, though we currently all meet together weekly to update all teams on progress. You can find out more on our Slack, which you can join on <a href="https://www.sfcivictech.org/">our site here</a>
 
 The teams are:
 * Groups 1 - 3 - the project is currently split up into the different views our app will present:
@@ -95,7 +95,7 @@ The Caseload consists of:
         * Students and their IEPs. (The students are unique to the Case Manager for that school year)
         * Para-educators that the Case Manager assigns to data collection for a student on the Caseload (Some Paras assist more than one CM)
     * Group 2: Benchmark Data Collection (aka The Para-educator View) - A web app with a mobile-first view, for the Para to collect data (And the CM if they are so inclined)
-    * Group 3: The Data Visualization - Graphs and charts for the CM View to visualize the collected data
+    * Group 3: The Data Visualization - Graphs and charts for the CM View to visualize the collected data. This is currently under development and in progress. 
 * Design Team: Handling the styling and visual layout of the different parts of the app
 * Tech Team (Us!): Programming and deploying the app!
 
