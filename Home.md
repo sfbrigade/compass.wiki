@@ -379,7 +379,7 @@ Try to stick with the UX/UI team's styles per the Figma as much as possible. The
 
 The terms below are commonly used in the app docs. For the purpose of Compass, we have established *these definitions* of these words for our app. Please note that these terms may be easily confused due to conflicts in meaning from earlier docs and from external sources. For the purpose of this app, go with these meanings.
 
-**Case Manager/CM:** The teachers who set up the Compass app and assign Benchmarks to the Paras in their Caseloads. They usually have a mix of students, including students who need extra support. These latter students have IEPs.
+**Case Manager/CM:** A teacher who sets up the Compass application and assign Benchmarks to the Para-Educators in their Caseloads. They usually have a mix of students, including students who need extra support. These latter students have IEPs.
 
 **Para-educator/Para:** A Para-educator is a staff member assisting the IEP students on behalf of the Case Manager. Paras sometimes have specialties and can assist different Case Managers. The Paras sit down with the students to have them do the activities on the Benchmarks and use the Compass app to collect the data from those student activities/Benchmarks.
 
