@@ -84,7 +84,9 @@ Compass is maintained by a small, but dedicated core team with active contributi
 ## Current Project Status
 <p align="right">(<a href="#wiki-top">back to top</a>)</p>
 
-We are currently in the middle of the build and could use the help! Much of the design for the two groups (CM and Para) is built, but the engineers need to refactor to the updated specs and build out the features that are not yet functional or present. The engineers are working on the components and logic revolving around the data visualization, while the product team is reviewing the staging site and prepping for user testing.  
+We are currently in the middle of the build and could use the help! Much of the design for the two groups (CM and Para) is built, but the engineers need to refactor to the updated specs and build out the features that are not yet functional or present. 
+* _The engineers are working on the components and logic revolving around the data visualization._
+* _The product team is reviewing the staging site and prep for user testing._  
 
 ## MVP Definition 
 <p align="right">(<a href="#wiki-top">back to top</a>)</p>
