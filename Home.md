@@ -54,8 +54,8 @@ After allowing for easy data collection, the Compass app will graph that data fo
 
 ## Additional Documentation
 <p align="right">(<a href="#wiki-top">back to top</a>)</p>
-<a href="https://www.figma.com/design/m09znscRXNqSziAiEbNLTf/Compass-Designs?node-id=1-5&t=IrWiiAuY2u9NiR6W-1">MVP 1 Figma Designs</a>
 <br><a href="https://www.notion.so/PRD-Compass-2234896efbda804a8046ff498fcbe3cc?source=copy_link">Product Requirement Document</a>
+<a href="https://www.figma.com/design/m09znscRXNqSziAiEbNLTf/Compass-Designs?node-id=1-5&t=IrWiiAuY2u9NiR6W-1">MVP 1 Figma Designs</a>
 <br><a href="https://docs.google.com/document/d/1RZDwgBebIjILPy9rI8dM7mZtDYNosEHft1Y_zOsxAeo/edit?usp=sharing
 ">Summer 2024 Goals & Priorities</a>
 
