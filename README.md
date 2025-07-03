@@ -86,7 +86,7 @@ We are currently in the middle of the build and could use the help! Much of the 
 ## MVP Definition 
 The MVP (Minimum Viable Product) is the smallest functional version of Compass that provides meaningful value to Case Managers and Para-Educators. The goal is to replace manual IEP data collection workflows with a digital tool that enables:
 
-* Setup of a student's profile to create, edit, and assign benchmarks related the student's goals
+* Setup a student's profile to create, edit, and assign benchmarks related to a student's goals
 * Simple data entry by Paras and CMs
 * Progress tracking over time
 
@@ -98,3 +98,9 @@ The MVP (Minimum Viable Product) is the smallest functional version of Compass t
 <br>Email 
 <br>Grade Level
 <br>IEP Start & End Dates
+<br> Archive
+* Add IEP Goal
+* Create a student's benchmark within a goal 
+<br>Instructional Guidelines 
+<br>Data Collection Guidelines
+* 
