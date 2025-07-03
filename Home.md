@@ -101,6 +101,6 @@ The MVP (Minimum Viable Product) is the smallest functional version of Compass t
 <br> Archive
 * Add IEP Goal
 * Create a student's benchmark within a goal 
-<br>Instructional Guidelines 
+>Instructional Guidelines 
 <br>Data Collection Guidelines
 * 
