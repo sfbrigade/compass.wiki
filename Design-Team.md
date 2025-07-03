@@ -1,10 +1,10 @@
 <a name="wiki-top"></a>
 <p align="right">Last edit July 2th, 2025</p>
 
-<h1 align="left"> Introduction </h1>
-<br />
-<h3 align="left"> Compass </h3>
-<p style='text-align: left;'>
+## Introduction
+
+***
+
 Welcome to Compass Design System! This quick start guide will help you get started with using our system to design complete interfaces.
 Compass Design System includes two main components: styles and components. These are the building blocks of our design system and will provide a solid foundation for designing your responsive web application.
 
