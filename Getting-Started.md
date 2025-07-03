@@ -34,23 +34,6 @@
   </ol>
 </details>
 
-### Tech Stack
-
-* TypeScript
-* React
-* Next
-* tRPC
-* Node
-* PostgreSQL
-* Zapatos
-* Docker (optional for installation but required to have on your desktop for testing to work)
-* Ava (for back-end testing)
-
-
----
-
-<p align="right">(<a href="#wiki-top">back to top</a>)</p>
-
 ## Getting Started
 
 <a href="https://github.com/sfbrigade/compass/blob/main/README.md">Please use the Repo's README</a> to handle installation. 
@@ -94,6 +77,23 @@ Please:
 * If the above team cannot get back to you in 2-3 days, address the tech group on Slack or at one of the many meetings to check to see if those folks are ok - it’s possible the teammates DM’d someone else about a change of plans due to unforeseen circumstances, and the person they messaged hasn’t had a chance to tell the group.
 * Once you have the go-ahead from the assignees or the tech team to tackle the bottleneck, <a href="#co-authoring">follow the steps in Co-authoring</a> 
 * Feel free to update the tech channel with your intentions.
+
+### Tech Stack
+
+* TypeScript
+* React
+* Next
+* tRPC
+* Node
+* PostgreSQL
+* Zapatos
+* Docker (optional for installation but required to have on your desktop for testing to work)
+* Ava (for back-end testing)
+
+
+---
+
+<p align="right">(<a href="#wiki-top">back to top</a>)</p>
 
 ### Using GitHub Issues
 
