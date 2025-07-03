@@ -95,6 +95,6 @@ The MVP (Minimum Viable Product) is the smallest functional version of Compass t
 * Case Manager Login (via Google Email) 
 * Create a Student's profile 
 > Full Name
-> Email 
+<br> > Email 
 > Grade Level
 > IEP Start & End Dates
