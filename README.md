@@ -91,4 +91,6 @@ The MVP (Minimum Viable Product) is the smallest functional version of Compass t
 * Progress tracking over time
 
 ### MVP Scope
-* Case Manager Login (via Google Email) > Done
+* Case Manager Login (via Google Email) 
+***
+Done
