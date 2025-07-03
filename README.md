@@ -40,7 +40,7 @@ This wiki will be updated when possible, revision date noted at the top of the W
 <h2>Note: Designers</h2>
 Most of the information on this home page is directed towards how to contribute as a Software Engineer. For Design-Team-Specific Documentation, head to the <a href="https://github.com/sfbrigade/compass/wiki/Design-Team">Design Team's Page in the wiki</a>, or join the Compass Slack channel, links at the <a href="https://www.sfcivictech.org/">SF Civic Tech</a> site.
 
-### Project Overview
+## Project Overview
 
 Project Compass is a web app designed to make it easier for Case Managers (Teachers) and Para-educators (Teachers' Assistants) in a school district to set and record a student's progress towards their IEP (Individual Educational Plan) goals. The IEP goals are established annually in meetings with the Case Managers and the Stakeholders (Usually the parents and any specialists).
 
@@ -49,24 +49,23 @@ Historically, Case Managers (CM's) would use spreadsheets to store students' pro
 The Compass app seeks to make CM's setup of the data collection activities straightforward, but most importantly seeks to make the activity data collection for the Paras fast and simple.
 After allowing for easy data collection, the Compass app will graph that data for the CM to have an easy visualization of the students' progress on each Benchmark (the activities that lead toward a student reaching an IEP goal). This way, the CM can be quicker to adapt and adjust the activities for the student, and can compose Progress reports for the stakeholders.
 
-
 ---
 
 <p align="right">(<a href="#wiki-top">back to top</a>)</p>
 
-### Current Teams
+## Current Teams
 
 Compass is maintained by a small, but dedicated core team with active contributions from engineering and product leadership. As a volunteer-led project, team composition changes frequently, and contributors engage based on availability. We coordinate via weekly check-ins on Tuesdays and use Slack as our primary communication channel. You can find out more on our Slack, which you can join on <a href="https://www.sfcivictech.org/">our site here</a>
 
-## Team Structure
+### Team Structure
 * **Merged Product Pod:** Design and development are now merged into a single product pod. While the initial design work has been completed and handed off, design support is currently limited. We're seeking additional UX contributors to support future design and research iterations.
 
-## Active Contributors
+### Active Contributors
 * **Project Lead:** Oversees MVP definition, project direction, and scope decisions.
 * **Engineering Lead & Engineer:** Focused on implementation, currently developing the data visualization features.
 * **UX Support (as needed):** Designer is available for limited support; additional design capacity is needed.
 
-## App Development Areas
+### App Development Areas
 * **Case Manager View:** Built and available on staging. This includes caseload setup, student IEP creation, and benchmark/task management.
 * **Para-Educator View:** **Status TBD.** <br>pending confirmation if the interface has been built and tested.
 
