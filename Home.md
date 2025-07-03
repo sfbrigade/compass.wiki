@@ -26,6 +26,8 @@
         <li><a href="#project-overview">Project Overview</a></li>
         <li><a href="#current-teams">Current Teams</a></li>
         <li><a href="#current-project-status">Current Project Status</a></li>
+        <li><a href="#MVP-definition">MVP Definition</a></li>
+       <li><a href="#MVP-scope">MVP Scope</a></li>
       </ul>
     </li>
  </ol>
@@ -49,14 +51,15 @@ Historically, Case Managers (CM's) would use spreadsheets to store students' pro
 The Compass app seeks to make CM's setup of the data collection activities straightforward, but most importantly seeks to make the activity data collection for the Paras fast and simple.
 After allowing for easy data collection, the Compass app will graph that data for the CM to have an easy visualization of the students' progress on each Benchmark (the activities that lead toward a student reaching an IEP goal). This way, the CM can be quicker to adapt and adjust the activities for the student, and can compose Progress reports for the stakeholders.
 
+
 ## Additional Documentation
+<p align="right">(<a href="#wiki-top">back to top</a>)</p>
 <a href="https://www.figma.com/design/m09znscRXNqSziAiEbNLTf/Compass-Designs?node-id=1-5&t=IrWiiAuY2u9NiR6W-1">MVP 1 Figma Designs</a>
 <br><a href="https://www.notion.so/PRD-Compass-2234896efbda804a8046ff498fcbe3cc?source=copy_link">Product Requirement Document</a>
----
 
-<p align="right">(<a href="#wiki-top">back to top</a>)</p>
 
 ## Current Teams
+<p align="right">(<a href="#wiki-top">back to top</a>)</p>
 
 Compass is maintained by a small, but dedicated core team with active contributions from engineering and product leadership. As a volunteer-led project, team composition changes frequently, and contributors engage based on availability. We coordinate via weekly check-ins on Tuesdays and use Slack as our primary communication channel. You can find out more on our Slack, which you can join on <a href="https://www.sfcivictech.org/">our site here</a>
 
@@ -79,14 +82,13 @@ Compass is maintained by a small, but dedicated core team with active contributi
 * New contributors are encouraged to review this README and reach out to Francis Li (Engineering Lead/Co-Founder of SF Civic Tech) to get onboarded and Jeremie Montero (Project Lead) to find tasks in our Slack channel: #proj-compass. 
 
 ## Current Project Status
+<p align="right">(<a href="#wiki-top">back to top</a>)</p>
 
 We are currently in the middle of the build and could use the help! Much of the design for the three different groups has been done, but the engineers need to both refactor what has been built to the updated specs, and also build out the features that are not yet functional or present.
 
----
-
+## MVP Definition 
 <p align="right">(<a href="#wiki-top">back to top</a>)</p>
 
-## MVP Definition 
 The MVP (Minimum Viable Product) is the smallest functional version of Compass that provides meaningful value to Case Managers and Para-Educators. The goal is to replace manual IEP data collection workflows with a digital tool that enables:
 
 * Set up a student's profile to create, edit, and assign benchmarks related to a student's goals
@@ -94,6 +96,8 @@ The MVP (Minimum Viable Product) is the smallest functional version of Compass t
 * Progress tracking over time
 
 ## MVP Scope
+<p align="right">(<a href="#wiki-top">back to top</a>)</p>
+
 ### Completed Features (in staging) 
 * Case Manager Login (via Google Email) 
 * Add Staff
