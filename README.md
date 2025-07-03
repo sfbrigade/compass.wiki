@@ -26,7 +26,6 @@
         <li><a href="#project-overview">Project Overview</a></li>
         <li><a href="#current-teams">Current Teams</a></li>
         <li><a href="#current-project-status">Current Project Status</a></li>
-        <li><a href="#tech-stack">Tech Stack</a></li>
       </ul>
     </li>
   </ol>
