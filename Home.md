@@ -1,5 +1,5 @@
 <a name="wiki-top"></a>
-<p align="right">Last edit: July 2th, 2025</p>
+<p align="right">Last edit: July 3th, 2025</p>
 
 <div align="center">
   <a href="https://github.com/sfbrigade/compass.git">
@@ -49,6 +49,9 @@ Historically, Case Managers (CM's) would use spreadsheets to store students' pro
 The Compass app seeks to make CM's setup of the data collection activities straightforward, but most importantly seeks to make the activity data collection for the Paras fast and simple.
 After allowing for easy data collection, the Compass app will graph that data for the CM to have an easy visualization of the students' progress on each Benchmark (the activities that lead toward a student reaching an IEP goal). This way, the CM can be quicker to adapt and adjust the activities for the student, and can compose Progress reports for the stakeholders.
 
+## Additional Documentation
+<a href="https://www.figma.com/design/m09znscRXNqSziAiEbNLTf/Compass-Designs?node-id=1-5&t=IrWiiAuY2u9NiR6W-1">MVP 1 Figma Designs</a>
+<br><a href="https://www.notion.so/PRD-Compass-2234896efbda804a8046ff498fcbe3cc?source=copy_link">Product Requirement Document</a>
 ---
 
 <p align="right">(<a href="#wiki-top">back to top</a>)</p>
