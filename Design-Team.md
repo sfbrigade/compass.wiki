@@ -17,6 +17,6 @@ This page documents design decisions, tools, workflows, and open needs for the C
 * <a href="https://m3.material.io/">**Design System**</a> 
 
 ## Key UX Decisions 
-* _Review CM and Para flow on the staging site to track bugs and issues _
+* _Review CM and Para flow on the staging site to track bugs and issues_
 * _Create a user testing plan and script_ 
 * _Recruit CM and Para SMEs_
