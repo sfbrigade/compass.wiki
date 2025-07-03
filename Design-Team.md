@@ -14,6 +14,7 @@ This page documents design decisions, tools, workflows, and open needs for the C
 * **Design Owner:** Jeremie 
 * **Status:** _MVP 1 hand off to development and review staging site_ 
 * <a href="https://www.figma.com/design/m09znscRXNqSziAiEbNLTf/Compass-Designs?node-id=1-5&t=IrWiiAuY2u9NiR6W-1">**MVP 1 Figma Designs**</a> 
+* <a href="https://www.figma.com/board/d6Cymsuy5sx9V3RBPNf4gn/Interview-synthesis?node-id=0-1&t=aO2uJQdk52DAPL5Z-1/">**V1 User Journeys and Flows**</a> 
 * <a href="https://m3.material.io/">**Design System**</a> 
 
 ## Key UX Decisions 
