@@ -67,8 +67,14 @@ Compass is maintained by a small, but dedicated core team with active contributi
 
 ### App Development Areas
 * **Case Manager View:** Built and available on staging. This includes caseload setup, student IEP creation, and benchmark/task management.
-* **Para-Educator View:** **Status TBD.** <br>pending confirmation if the interface has been built and tested.
+* **Para-Educator View:** Status TBD. Pending confirmation if the interface has been built and tested.
+* **Data Visualization:** Actively under development by the current engineering team.
 
-### Current Project Status
+### Contributions & Onboarding
+* There is no fixed commitment for volunteers. Contributors are welcome to join as their availability permits.
+
+* New contributors are encouraged to review this README and reach out to Francis Li (Engineering Lead/Co-Founder of SF Civic Tech) to get onboarded and Jeremie Montero (Project Lead) to find tasks in our Slack channel. 
+
+## Current Project Status
 
 We are currently in the middle of the build and could use the help! Much of the design for the three different groups has been done, but the engineers need to both refactor what has been built to the updated specs, and also build out the features that are not yet functional or present.
