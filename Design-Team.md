@@ -11,6 +11,12 @@ This page documents design decisions, tools, workflows, and open needs for the C
 * The experience reflects the current experiences of CMs and Para-Educators. 
 
 ## Design Documentations
+* **Design Owner:** Jeremie 
+* **Status:** _MVP 1 hand off to development and review staging site_ 
 * <a href="https://www.figma.com/design/m09znscRXNqSziAiEbNLTf/Compass-Designs?node-id=1-5&t=IrWiiAuY2u9NiR6W-1">**MVP 1 Figma Designs**</a> 
-* **Status:** MVP 1 hand off to development and review staging site 
-* **Design Owner:** 
+* <a href="https://m3.material.io/">**Design System**</a> 
+
+## Key UX Decisions 
+* _Review CM and Para flow on the staging site to track bugs and issues _
+* _Create a user testing plan and script_ 
+* _Recruit CM and Para SMEs_
