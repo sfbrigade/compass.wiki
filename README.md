@@ -19,7 +19,6 @@
 <!-- TABLE OF CONTENTS -->
 <details>
   <summary>Table of Contents</summary>
-  <ol>
     <li>
       <a href="#about-the-project">About The Project</a>
       <ul>
@@ -28,7 +27,6 @@
         <li><a href="#current-project-status">Current Project Status</a></li>
       </ul>
     </li>
-  </ol>
 </details>
 
 ## About The Project
