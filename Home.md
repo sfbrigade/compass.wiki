@@ -73,7 +73,7 @@ Compass is maintained by a small, but dedicated core team with active contributi
 ### Contributions & Onboarding
 * There is no fixed commitment for volunteers. Contributors are welcome to join as their availability permits.
 
-* New contributors are encouraged to review this README and reach out to Francis Li (Engineering Lead/Co-Founder of SF Civic Tech) to get onboarded and Jeremie Montero (Project Lead) to find tasks in our Slack channel. 
+* New contributors are encouraged to review this README and reach out to Francis Li (Engineering Lead/Co-Founder of SF Civic Tech) to get onboarded and Jeremie Montero (Project Lead) to find tasks in our Slack channel: #proj-compass. 
 
 ## Current Project Status
 
