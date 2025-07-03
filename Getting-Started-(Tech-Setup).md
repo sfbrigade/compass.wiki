@@ -1,5 +1,5 @@
 <a name="wiki-top"></a>
-<p align="right">**Last edit:** July 2th, 2025</p>
+<p align="right">Last edit: July 2th, 2025</p>
 
 <!-- TABLE OF CONTENTS -->
 <details>
