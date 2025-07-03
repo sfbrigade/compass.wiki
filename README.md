@@ -37,7 +37,7 @@ Hello, Engineers and Designers seeking to contribute to the Compass app!
 This Wiki is set up to guide you on how to contribute to the repo, and will hopefully answer a few of your questions as to what phase the project is in and how to self-assign issues and build out components.
 This wiki will be updated when possible, revision date noted at the top of the Wiki.
 
-<h2>Note: Designers</h2>
+### Note: Designers
 Most of the information on this home page is directed towards how to contribute as a Software Engineer. For Design-Team-Specific Documentation, head to the <a href="https://github.com/sfbrigade/compass/wiki/Design-Team">Design Team's Page in the wiki</a>, or join the Compass Slack channel, links at the <a href="https://www.sfcivictech.org/">SF Civic Tech</a> site.
 
 ## Project Overview
