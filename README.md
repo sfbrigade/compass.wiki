@@ -56,18 +56,19 @@ After allowing for easy data collection, the Compass app will graph that data fo
 
 ### Current Teams
 
-Compass is split up into five teams, though we currently all meet together weekly to update all teams on progress. You can find out more on our Slack, which you can join on <a href="https://www.sfcivictech.org/">our site here</a>
+Compass is maintained by a small, but dedicated core team with active contributions from engineering and product leadership. As a volunteer-led project, team composition changes frequently, and contributors engage based on availability. We coordinate via weekly check-ins on Tuesdays and use Slack as our primary communication channel. You can find out more on our Slack, which you can join on <a href="https://www.sfcivictech.org/">our site here</a>
 
-The teams are:
-* Groups 1 - 3 - the project is currently split up into the different views our app will present:
-    * Group 1: The Staff Benchmark Assignment (aka Case Manager View) - A web app with a browser-first view, for the setup of the Caseload and assignment of the Benchmarks.<br>
-The Caseload consists of:
-        * Students and their IEPs. (The students are unique to the Case Manager for that school year)
-        * Para-educators that the Case Manager assigns to data collection for a student on the Caseload (Some Paras assist more than one CM)
-    * Group 2: Benchmark Data Collection (aka The Para-educator View) - A web app with a mobile-first view, for the Para to collect data (And the CM if they are so inclined)
-    * Group 3: The Data Visualization - Graphs and charts for the CM View to visualize the collected data. This is currently under development and in progress. 
-* Design Team: Handling the styling and visual layout of the different parts of the app
-* Tech Team (Us!): Programming and deploying the app!
+##Team Structure
+* **Merged Product Pod:** Design and development are now merged into a single product pod. While the initial design work has been completed and handed off, design support is currently limited. We're seeking additional UX contributors to support future design and research iterations.
+
+##Active Contributors
+* **Project Lead:** Oversees MVP definition, project direction, and scope decisions.
+* **Engineering Lead & Engineer:** Focused on implementation, currently developing the data visualization features.
+* **UX Support (as needed):** Designer is available for limited support; additional design capacity is needed.
+
+##App Development Areas
+* **Case Manager View:** Built and available on staging. This includes caseload setup, student IEP creation, and benchmark/task management.
+* **Para-Educator View:** **Status TBD.** <br>pending confirmation if the interface has been built and tested.
 
 ### Current Project Status
 
