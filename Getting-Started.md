@@ -3,18 +3,10 @@
   <summary>Table of Contents</summary>
   <ol>
     <li>
-      <a href="#about-the-project">About The Project</a>
-      <ul>
-        <li><a href="#project-overview">Project Overview</a></li>
-        <li><a href="#current-teams">Current Teams</a></li>
-        <li><a href="#current-project-status">Current Project Status</a></li>
-        <li><a href="#tech-stack">Tech Stack</a></li>
-      </ul>
-    </li>
-    <li>
       <a href="#getting-started">Getting Started</a>
       <ul>
         <li><a href="#tech-team-agreement">Tech Team Agreement</a></li>
+        <li><a href="#tech-stack">Tech Stack</a></li>
         <li><a href="#using-github-issues">Using GitHub Issues</a></li>
         <li><a href="#adding-components">Adding Components</a></li>
         <li><a href="#git-workflow">Git Workflow</a></li>
