@@ -78,3 +78,17 @@ Compass is maintained by a small, but dedicated core team with active contributi
 ## Current Project Status
 
 We are currently in the middle of the build and could use the help! Much of the design for the three different groups has been done, but the engineers need to both refactor what has been built to the updated specs, and also build out the features that are not yet functional or present.
+
+---
+
+<p align="right">(<a href="#wiki-top">back to top</a>)</p>
+
+## MVP Definition 
+The MVP (Minimum Viable Product) is the smallest functional version of Compass that provides meaningful value to Case Managers and Para-Educators. The goal is to replace manual IEP data collection workflows with a digital tool that enables:
+
+* Setup of a student's profile to create, edit, and assign benchmarks related the student's goals
+* Simple data entry by Paras and CMs
+* Progress tracking over time
+
+### MVP Scope
+* Case Manager Login (via Google Email) > Done
