@@ -308,27 +308,6 @@ Try to stick with the UX/UI team's styles per the Figma as much as possible. The
 * <a href="https://trpc.io/">tRPC</a>
 * <a href="https://kysely-org.github.io/kysely/">Kysely</a>
 
-### Glossary Of Terms
-
-The terms below are commonly used in the app docs. For the purpose of Compass, we have established *these definitions* of these words for our app. Please note that these terms may be easily confused due to conflicts in meaning from earlier docs and from external sources. For the purpose of this app, go with these meanings.
-
-**Case Manager/CM:** A teacher who sets up the Compass application and assign Benchmarks to the Para-Educators in their Caseloads. They usually have a mix of students, including students who need extra support. These latter students have IEPs.
-
-**Para-educator/Para:** A Para-educator is a staff member assisting the IEP students on behalf of the Case Manager. Paras sometimes have specialties and can assist different Case Managers. The Paras sit down with the students to have them do the activities on the Benchmarks and use the Compass app to collect the data from those student activities/Benchmarks.
-
-**IEP:** Individual Educational Plan. This is an annual Plan built with a student's stakeholders (usually the CM, parents, and specialists) for that student on the same date every year. The stakeholders gather to assess the student's current needs and areas of growth and agree on goals to help the student work on those areas.
-
-**Goal:** Also called "Annual Goal," a Goal is set and tracked by the Case Manager outside of the Compass app. These goals are put into language that is NOT activity-based language, like "Get student up to 5th-grade reading level." Compass is not tracking these.
-
-**Benchmark:** Also called "Task," "Sub-Goal," and "Short-term Objective," a Benchmark is a student activity or action that Paras collect data on with the Compass app to track student progress *towards a goal*. Benchmarks are distinguished by being *an activity or occurrence*, like "Have student complete 5 sentences with minimal assistance with 80% accuracy in 4 out of 5 trials." The main way to remember how to distinguish between a Goal and a Benchmark is to ask yourself "Is this an actual *activity or action?*" If the answer is yes, **it is a Benchmark.** The Case Manager decides the minimum number of Trials/Data Collection activities for each Benchmark, and regardless of how many times data has been collected on a Benchmark, decides when that Benchmark is "complete" and can be archived.
-**NOTE! The User-facing language uses "Benchmark" but some of the backend language uses "SubGoal". This is to connect and distinguish their relationship with Goals.
-
-**Task:** A Benchmark instance as it has been assigned to a Para for Data Collection. Students have Benchmarks. Paras are given Tasks for collecting data on those Benchmarks.
-
-**Trial:** A single occurrence of a Benchmark Task activity for the purposes of data collection, like one instance of the Para sitting down with the student to fill out a math or English worksheet. Paras collect data on Benchmark Tasks via Trials. 
-
-**Caseload:** The Case Manager's students who have IEPs, and the Paras who help them.
-
 ---
 
 <p align="right">(<a href="#wiki-top">back to top</a>)</p>
